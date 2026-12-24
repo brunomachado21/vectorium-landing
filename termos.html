@@ -1,60 +1,278 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" href="img/favicon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
   <title>Termos de Uso | Metricora</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <style>
-    :root{--bg:#F8FAFC;--card:#FFFFFF;--border:#E2E8F0;--text:#0F172A;--muted:#64748B;--green:#00C96B;--blue:#0EA5E9;}
-    *{box-sizing:border-box;margin:0;padding:0;}
-    body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
-    .topbar{background:rgba(248,250,252,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:1rem 2rem;position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;}
-    .btn-back{color:var(--muted);text-decoration:none;font-weight:500;transition:0.2s;}
-    .btn-back:hover{color:var(--text);}
-    .container{max-width:800px;margin:2rem auto;padding:2rem;background:var(--card);border-radius:12px;box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);border:1px solid var(--border);}
-    h1{font-family:'Poppins',sans-serif;font-size:2rem;color:var(--text);margin-bottom:1.5rem;}
-    h2{font-size:1.25rem;color:var(--blue);margin-top:2rem;margin-bottom:1rem;}
-    p{margin-bottom:1rem;color:var(--text);}
-    ul{margin-left:1.5rem;margin-bottom:1rem;}
-    li{margin-bottom:0.5rem;}
-    .alert-box{background:rgba(234,179,8,0.1);border:1px solid rgba(234,179,8,0.3);padding:1rem;border-radius:8px;display:flex;gap:1rem;align-items:flex-start;margin:1.5rem 0;}
-    footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.875rem;}
-    footer a{color:var(--blue);text-decoration:none;margin:0 10px;}
+    :root {
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --secondary: #475569;
+      --muted: #64748B;
+      --green: #00C96B;
+      --blue: #0EA5E9;
+      --gradient: linear-gradient(135deg, #00C96B 0%, #0EA5E9 100%);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      background-image: radial-gradient(circle, rgba(14,165,233,0.07) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: var(--text);
+      line-height: 1.72;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248,250,252,0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .navbar-logo { height: 32px; width: auto; display: block; }
+    .navbar-back {
+      color: var(--secondary);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: color 0.2s;
+    }
+    .navbar-back:hover { color: var(--green); }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .doc-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 8px 36px rgba(0,0,0,0.06);
+      position: relative;
+      overflow: hidden;
+    }
+    .doc-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--gradient);
+    }
+    .updated {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #047857;
+      background: rgba(0,201,107,0.1);
+      border: 1px solid rgba(0,201,107,0.22);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(1.75rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 0.9rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 0.95rem; color: var(--secondary); font-size: 0.95rem; }
+    ul { margin: 0.4rem 0 1rem 1.35rem; color: var(--secondary); font-size: 0.94rem; }
+    li { margin-bottom: 0.48rem; }
+    strong { color: var(--text); }
+    a.inline-link { color: var(--blue); text-decoration: none; font-weight: 600; }
+    a.inline-link:hover { text-decoration: underline; }
+    .alert-box {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      padding: 1rem 1.15rem;
+      border-radius: 12px;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.88rem;
+      color: #92400E;
+      line-height: 1.6;
+    }
+    .alert-box strong { color: #78350F; }
+    footer {
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      padding: 2.25rem 1.5rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: #94A3B8;
+    }
+    footer .footer-links { margin-bottom: 0.7rem; }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+      margin: 0 0.75rem;
+      transition: color 0.2s;
+    }
+    footer a:hover { color: var(--green); }
+    @media (max-width: 600px) {
+      .navbar { padding: 0.85rem 1rem; }
+      .doc-card { padding: 1.75rem 1.25rem; }
+    }
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <div style="font-family:'Poppins',sans-serif;font-size:1.25rem;color:var(--blue);font-weight:800;">Metricora</div>
-    <a href="index.html" class="btn-back">← Voltar</a>
-  </div>
-  <div class="container">
-    <h1>Termos de Uso</h1>
-    <p>Ao adquirir ou utilizar o aplicativo Metricora, você concorda legalmente com os termos estabelecidos pela Vectorium Systems.</p>
-    
-    <h2>1. Licença de Uso e Planos</h2>
-    <p>O Metricora opera sob um modelo de contas Gratuitas (FREE) e Licenças Premium (PRO). A Licença PRO desbloqueia recursos avançados, como ferramentas de Inteligência Artificial, backup em nuvem contínuo e métricas aprofundadas.</p>
-    
-    <h2>2. Gerenciamento de Dispositivos</h2>
-    <p>A Licença PRO possui limites de acesso simultâneo baseados no seu plano de aquisição. O sistema gerencia essas conexões automaticamente. Se você exceder o limite de dispositivos conectados da sua licença, ao fazer login num aparelho novo, o sistema poderá desconectar automaticamente o dispositivo mais antigo (revogação de sessão).</p>
 
-    <h2>3. O que define "Vitalício"?</h2>
-    <p>Se você adquiriu uma Licença Vitalícia, ela garante o uso da versão adquirida sem cobranças de mensalidades para as funcionalidades do momento da compra. Isso inclui correções de bugs, segurança em nuvem e manutenções de infraestrutura. Novas versões principais e reformulações completas do sistema (ex: Metricora 2.0) poderão ser comercializadas separadamente no futuro.</p>
+  <nav class="navbar">
+    <a href="index.html" aria-label="Voltar ao Metricora">
+      <img src="img/logo.png" alt="Metricora" class="navbar-logo" />
+    </a>
+    <a href="index.html" class="navbar-back">
+      <i class="ph-bold ph-arrow-left"></i> Voltar ao site
+    </a>
+  </nav>
 
-    <h2>4. Limitação de Responsabilidade e IA</h2>
-    <div class="alert-box">
-      <span style="font-size:1.2rem;">⚠️</span>
-      <div style="font-size:0.875rem;color:#92400E;"><strong>Atenção:</strong> As análises geradas pelo "Coach IA" são sugestões estratégicas geradas por algoritmos. O Metricora não garante resultados financeiros exatos e não atua como contabilidade oficial.</div>
-    </div>
-    <p>Apesar de oferecermos Sincronização em Nuvem em tempo real e Backups, falhas de conectividade ou indisponibilidade temporária de servidores podem ocorrer. A Vectorium Systems não se responsabiliza por lucros cessantes decorrentes de falhas de rede. É responsabilidade do usuário manter o aplicativo atualizado e conectado à internet esporadicamente para garantir a subida dos dados.</p>
+  <main>
+    <article class="doc-card">
+      <span class="updated">Última atualização: 24 de dezembro de 2026</span>
+      <h1>Termos de Uso</h1>
+      <p>
+        Estes Termos de Uso regulam o acesso e a utilização do aplicativo <strong>Metricora</strong> (Android e Versão Web) e das páginas em <strong>vectorium.tec.br</strong>, disponibilizados pela <strong>Vectorium Systems</strong>. Ao criar uma conta, acessar o sistema ou adquirir uma licença, você declara ter lido e concordado com estes Termos e com a nossa <a class="inline-link" href="privacidade.html">Política de Privacidade</a>.
+      </p>
 
-    <h2>5. Garantia e Reembolso</h2>
-    <p>Em conformidade com o Art. 49 do CDC, garantimos o reembolso integral em até 7 dias após a data de compra. Após a expiração desse prazo ou utilização prolongada dos recursos premium na nuvem, a licença não é passível de estorno.</p>
-  </div>
+      <h2>1. Licença de Uso e Planos</h2>
+      <p>
+        Concedemos a você uma licença pessoal, limitada, não exclusiva e intransferível para utilizar o Metricora conforme o plano vinculado à sua conta. Ambos os planos utilizam arquitetura em nuvem (<strong>Cloud-First</strong> via Supabase) e exigem conexão com a internet para autenticação e sincronização de dados.
+      </p>
+      <ul>
+        <li><strong>Plano Free (R$ 0):</strong> acesso aos recursos essenciais de registro de vendas e despesas, histórico básico, sincronização em nuvem e uso em <strong>1 dispositivo ativo</strong>.</li>
+        <li><strong>Plano PRO (R$ 97,90 em pagamento único):</strong> inclui tudo do plano Free, uso em até <strong>2 dispositivos simultâneos</strong>, relatório comparativo, projeção financeira, exportação de DRE em PDF e acesso aos recursos de Inteligência Artificial (<em>DRE com IA</em> e <em>Coach de Vendas</em>), sujeitos a cota diária de uso razoável.</li>
+      </ul>
+
+      <h2>2. Pagamento, Entrega e Ativação da Licença</h2>
+      <p>
+        A aquisição da licença Metricora PRO é processada exclusivamente pelo <strong>Stripe</strong> (cartão de crédito ou Pix). Eventuais cupons de desconto aplicam-se somente quando emitidos ou autorizados pela Vectorium Systems.
+      </p>
+      <ul>
+        <li>Após a confirmação do pagamento pelo Stripe, a chave de ativação (no formato <em>PRO-XXXX-...</em>) é enviada automaticamente para o e-mail informado no checkout pelo remetente <strong>suporte@vectorium.tec.br</strong>. Em pagamentos via Pix, o envio ocorre após a confirmação bancária.</li>
+        <li>Para ativar a licença no aplicativo, é obrigatório acessar ou criar uma conta utilizando <strong>o mesmo e-mail real informado na compra</strong> (contas criadas apenas com nome de usuário ou endereço sintético <em>@metricora.app</em> não podem ativar chaves vinculadas a e-mail).</li>
+        <li>A chave é pessoal e não deve ser compartilhada, revendida ou divulgada publicamente. Chaves expostas indevidamente poderão ser revogadas por segurança.</li>
+      </ul>
+
+      <h2>3. Gerenciamento de Dispositivos</h2>
+      <p>
+        O limite de sessões simultâneas varia conforme o plano (Free: 1 dispositivo; PRO: até 2 dispositivos). Quando o limite já estiver preenchido, o login em um novo dispositivo poderá ser bloqueado até que uma sessão anterior seja revogada manualmente na área de gerenciamento de dispositivos do aplicativo. Quando houver vaga disponível e existir sessão da mesma plataforma, o sistema poderá substituir o registro anterior conforme as regras internas de sessão.
+      </p>
+      <p>
+        Além do controle de sessões simultâneas, a chave de ativação fica vinculada ao identificador do dispositivo na primeira ativação. Em caso de troca de aparelho ou reinstalação que gere conflito de vínculo, entre em contato com o suporte para validação e orientação.
+      </p>
+
+      <h2>4. O que significa "Vitalício" e Limites de IA</h2>
+      <p>
+        A licença vitalícia concede o direito de uso dos recursos incluídos na versão adquirida do Metricora (<strong>v1.0.x</strong>) <strong>sem cobrança de mensalidades recorrentes</strong>, abrangendo correções de bugs e manutenção operacional razoável da plataforma enquanto o serviço permanecer ativo.
+      </p>
+      <ul>
+        <li><strong>Versões futuras:</strong> novas gerações principais ou reformulações completas do produto (por exemplo, <em>Metricora 2.0</em>) ou módulos opcionais avançados poderão ser ofertados separadamente no futuro.</li>
+        <li><strong>Uso razoável da IA:</strong> os recursos de Inteligência Artificial dependem de infraestrutura de terceiros (API do Google Gemini) e estão sujeitos a cotas diárias de uso justo (atualmente até <strong>30 consultas por dia por conta PRO</strong>) e a eventuais ajustes de modelo ou pausas temporárias para estabilidade e controle de custos.</li>
+        <li><strong>Continuidade:</strong> caso o serviço venha a ser descontinuado no futuro, buscaremos comunicar os usuários com antecedência razoável pelo e-mail cadastrado ou pelos canais oficiais.</li>
+      </ul>
+
+      <h2>5. Inteligência Artificial e Limitação de Responsabilidade</h2>
+      <div class="alert-box">
+        <i class="ph-fill ph-warning-circle" style="font-size:1.3rem;color:#D97706;flex-shrink:0;margin-top:2px;"></i>
+        <div>
+          <strong>Atenção:</strong> as análises geradas pelos recursos de IA (<em>DRE com IA</em> e <em>Coach de Vendas</em>) são sugestões automatizadas com fins exclusivamente informativos e de apoio à gestão. Elas podem conter imprecisões, não garantem resultados financeiros específicos e <strong>não substituem</strong> orientação contábil, fiscal, financeira ou jurídica profissional.
+        </div>
+      </div>
+      <p>
+        Nos limites permitidos pela legislação aplicável, a Vectorium Systems não se responsabiliza por decisões comerciais tomadas com base nas análises do aplicativo, por erros de preenchimento feitos pelo usuário ou por indisponibilidades temporárias decorrentes de falhas de rede, dispositivos do usuário ou provedores terceiros (como Supabase, Stripe, Resend e Google).
+      </p>
+      <p>
+        O usuário é responsável por manter o aplicativo atualizado, conferir seus registros financeiros e manter cópias próprias dos relatórios relevantes (como exportações em PDF).
+      </p>
+
+      <h2>6. Uso Aceitável e Segurança da Conta</h2>
+      <p>
+        Você é responsável por manter a confidencialidade da sua senha e das atividades realizadas em sua conta. Não é permitido:
+      </p>
+      <ul>
+        <li>Compartilhar, ceder comercialmente, revender ou tentar reutilizar chaves de licença em desacordo com estes Termos;</li>
+        <li>Tentar burlar controles de segurança, isolamento de dados, cotas de IA ou limites de dispositivos;</li>
+        <li>Utilizar os recursos de IA ou formulários do sistema para enviar conteúdo ilícito, abusivo ou que viole direitos de terceiros;</li>
+        <li>Realizar engenharia reversa indevida, automação abusiva ou ataques contra a infraestrutura da plataforma.</li>
+      </ul>
+      <p>
+        O descumprimento destas regras poderá resultar em suspensão temporária do acesso ou revogação da licença, sem prejuízo das medidas legais cabíveis.
+      </p>
+
+      <h2>7. Direito de Arrependimento e Reembolso</h2>
+      <p>
+        Em conformidade com o <strong>Art. 49 do Código de Defesa do Consumidor (Lei nº 8.078/1990)</strong>, nas compras realizadas pela internet você pode exercer o direito de arrependimento e solicitar o reembolso integral em até <strong>7 (sete) dias corridos</strong> contados da confirmação da compra ou da disponibilização do acesso.
+      </p>
+      <p>
+        Confirmado o estorno junto ao Stripe, a chave de ativação e o acesso PRO correspondentes serão revogados. Para solicitar reembolso dentro do prazo legal, envie mensagem para <a class="inline-link" href="mailto:suporte@vectorium.tec.br">suporte@vectorium.tec.br</a> informando o e-mail utilizado na compra. Após o prazo de 7 dias, compras não são reembolsáveis, ressalvadas as hipóteses previstas em lei.
+      </p>
+
+      <h2>8. Exclusão de Conta e Propriedade Intelectual</h2>
+      <p>
+        Você pode solicitar a exclusão da sua conta e dos seus dados a qualquer momento pela opção <em>Configurações → Excluir minha conta e dados</em> no aplicativo ou pelo e-mail <a class="inline-link" href="mailto:suporte@vectorium.tec.br">suporte@vectorium.tec.br</a>, conforme detalhado na <a class="inline-link" href="privacidade.html">Política de Privacidade</a>.
+      </p>
+      <p>
+        O software Metricora, sua marca, identidade visual, códigos e demais elementos pertencem à Vectorium Systems. Os dados comerciais e lançamentos inseridos por você permanecem sob sua titularidade.
+      </p>
+
+      <h2>9. Alterações, Lei Aplicável e Contato</h2>
+      <p>
+        Estes Termos podem ser atualizados periodicamente para refletir mudanças técnicas, comerciais ou legais, passando a vigorar a partir da publicação nesta página com a nova data de revisão.
+      </p>
+      <p>
+        Estes Termos são regidos pela legislação brasileira, incluindo o Código de Defesa do Consumidor quando aplicável à relação de consumo, preservado o foro legal competente.
+      </p>
+      <p style="margin-bottom:0;">
+        Em caso de dúvidas ou solicitações, fale com o suporte pelo e-mail <a class="inline-link" href="mailto:suporte@vectorium.tec.br">suporte@vectorium.tec.br</a> ou pelo WhatsApp <a class="inline-link" href="https://wa.me/5577981037422" target="_blank" rel="noopener">+55 (77) 98103-7422</a>.
+      </p>
+    </article>
+  </main>
+
   <footer>
-    <p style="margin-bottom:0.5rem;"><a href="index.html">Início</a><a href="privacidade.html">Política de Privacidade</a></p>
-    <p>&copy; 2026 Vectorium Systems. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="index.html">Início</a>
+      <a href="baixar.html">Baixar App</a>
+      <a href="vitalicio.html">Plano PRO</a>
+      <a href="privacidade.html">Privacidade</a>
+    </div>
+    <p>&copy; 2026 Vectorium Systems · Metricora v1.0.10 · A matemática não falha.</p>
   </footer>
+
 </body>
 </html>
