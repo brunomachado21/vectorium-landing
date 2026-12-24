@@ -11,51 +11,56 @@
     *{box-sizing:border-box;margin:0;padding:0;}
     body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;}
     .topbar{background:rgba(248,250,252,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:1rem 2rem;position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;}
-    .btn-back{color:var(--muted);text-decoration:none;font-weight:600;font-size:0.875rem;display:inline-flex;align-items:center;gap:0.4rem;transition:color 0.2s;}
-    .btn-back:hover{color:var(--green);}
-    .content{max-width:760px;margin:0 auto;padding:3rem 1.5rem 5rem;}
-    h1{font-family:'Poppins',sans-serif;font-size:2rem;font-weight:800;margin-bottom:0.5rem;color:var(--text);}
-    .subtitle{color:var(--muted);font-size:0.875rem;margin-bottom:2.5rem;padding-bottom:1.5rem;border-bottom:1.5px solid var(--border);}
-    h2{font-family:'Poppins',sans-serif;font-size:1.1rem;font-weight:700;margin:2rem 0 0.75rem;color:var(--text);}
-    p,li{font-size:0.9rem;color:#334155;margin-bottom:0.75rem;}
-    ul{padding-left:1.5rem;}
+    .btn-back{color:var(--muted);text-decoration:none;font-weight:500;transition:0.2s;}
+    .btn-back:hover{color:var(--text);}
+    .container{max-width:800px;margin:2rem auto;padding:2rem;background:var(--card);border-radius:12px;box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);border:1px solid var(--border);}
+    h1{font-family:'Poppins',sans-serif;font-size:2rem;color:var(--text);margin-bottom:1.5rem;}
+    h2{font-size:1.25rem;color:var(--blue);margin-top:2rem;margin-bottom:1rem;}
+    p{margin-bottom:1rem;color:var(--text);}
+    ul{margin-left:1.5rem;margin-bottom:1rem;}
     li{margin-bottom:0.5rem;}
-    .highlight-box{background:#F0FDF4;border-left:4px solid var(--green);border-radius:0 10px 10px 0;padding:1rem 1.25rem;margin:1rem 0;font-size:0.875rem;color:#14532D;}
-    footer{background:var(--card);border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:0.8rem;color:var(--muted);}
-    footer a{color:var(--muted);text-decoration:none;margin:0 0.5rem;}
-    footer a:hover{color:var(--green);}
+    footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.875rem;}
+    footer a{color:var(--blue);text-decoration:none;margin:0 10px;}
   </style>
 </head>
 <body>
-  <nav class="topbar">
-    <a href="index.html" class="btn-back"><i>←</i> Voltar ao Início</a>
-    <img src="img/logo.png" alt="Metricora" style="height:28px;">
-  </nav>
-  <div class="content">
+  <div class="topbar">
+    <div style="font-family:'Poppins',sans-serif;font-size:1.25rem;color:var(--blue);font-weight:800;">Metricora</div>
+    <a href="index.html" class="btn-back">← Voltar</a>
+  </div>
+  <div class="container">
     <h1>Política de Privacidade</h1>
-    <p class="subtitle"><strong>Última atualização:</strong> Maio de 2026</p>
-    <h2>1. O Princípio "Offline First" (Seus Dados Financeiros)</h2>
-    <div class="highlight-box"><strong>Resumo:</strong> O que acontece no seu celular, fica no seu celular.</div>
-    <p>O Metricora opera com armazenamento local (SQLite). Todos os dados sensíveis são salvos <strong>exclusivamente na memória interna do seu dispositivo</strong>. A Vectorium Systems <strong>NÃO tem acesso</strong> aos seus dados financeiros.</p>
-    <h2>2. Dados que Coletamos (Para Licenciamento)</h2>
+    <p>A privacidade dos seus dados comerciais é a fundação da Vectorium Systems. Esta política descreve com transparência como os seus dados são processados e protegidos.</p>
+    
+    <h2>1. Arquitetura Híbrida e Armazenamento</h2>
+    <p>O Metricora utiliza uma arquitetura <strong>Offline-First com Backup em Nuvem</strong>. Isso significa que seus lançamentos são salvos primariamente na memória do seu dispositivo (para acesso rápido sem internet) e sincronizados de forma segura com nossos servidores (Supabase) para garantir o backup, proteção contra perda de dados e acesso multi-dispositivos.</p>
+    
+    <h2>2. Dados que Coletamos</h2>
     <ul>
-      <li><strong>ID do Dispositivo (Android ID):</strong> Para gerar a Chave de Licença Vitalícia vinculada ao seu aparelho.</li>
-      <li><strong>Dados de Compra:</strong> Nome e e-mail informados no checkout para envio da chave e suporte técnico.</li>
+      <li><strong>Dados de Autenticação:</strong> Quando você cria uma conta via E-mail ou Google Sign-In, coletamos seu Nome, E-mail e o ID de Autenticação para identificar sua sessão.</li>
+      <li><strong>ID do Dispositivo:</strong> Coletamos identificadores anônimos do aparelho para gerenciar o limite de dispositivos simultâneos da sua licença.</li>
+      <li><strong>Dados Comerciais:</strong> Lançamentos financeiros, fornecedores, metas e receitas. Estes dados são estritamente vinculados à sua conta.</li>
     </ul>
-    <h2>3. Permissões do Android</h2>
+
+    <h2>3. Processamento de Inteligência Artificial (IA)</h2>
+    <p>O Metricora possui recursos avançados de análise de dados ("Coach IA"). Para gerar análises estratégicas, trechos anonimizados ou agregados do seu desempenho financeiro podem ser enviados temporariamente para a API do Google Gemini. <strong>Garantia legal:</strong> Estes dados são usados exclusivamente para formular a resposta para você e NÃO são utilizados pela Google ou pela Vectorium para treinar modelos de inteligência artificial públicos.</p>
+
+    <h2>4. Permissões do Aplicativo</h2>
     <ul>
-      <li><strong>Armazenamento:</strong> Para que você possa salvar relatórios PDF e arquivos de backup no seu celular.</li>
-      <li><strong>Notificações:</strong> Lembretes locais (ex: "Fechar o caixa"), sem envio de dados externos.</li>
+      <li><strong>Armazenamento/Arquivos:</strong> Para exportar ou importar arquivos de backup local (.sqlite) e gerar relatórios em PDF.</li>
+      <li><strong>Notificações:</strong> Para alertas de fechamento de caixa e lembretes diários.</li>
     </ul>
-    <h2>4. Pagamentos</h2>
-    <p>Todas as transações são processadas pelo <strong>Mercado Pago</strong>. A Vectorium Systems não tem acesso nem armazena dados do seu cartão de crédito ou chaves Pix.</p>
-    <h2>5. Contato e Exclusão de Dados</h2>
-    <p>Para remover seu registro (o que invalidará sua chave de licença), entre em contato:</p>
-    <p>📧 <strong>suporte@vectorium.tec.br</strong></p>
+
+    <h2>5. Pagamentos</h2>
+    <p>Todas as transações de compra de licenças são processadas diretamente pelo <strong>Mercado Pago</strong>. A Vectorium Systems não coleta, processa ou armazena dados de cartão de crédito ou chaves Pix.</p>
+
+    <h2>6. Seus Direitos e Exclusão de Dados (LGPD)</h2>
+    <p>Em conformidade com a LGPD e as políticas das lojas de aplicativos, você tem controle total sobre seus dados. Você pode apagar sua conta a qualquer momento <strong>diretamente no aplicativo</strong> acessando: <em>Configurações > Excluir minha conta e dados</em>.</p>
+    <p>Ao confirmar a exclusão, todos os seus dados locais e na nuvem serão permanentemente apagados, de forma irreversível. Para dúvidas, contate: <strong>suporte@vectorium.tec.br</strong>.</p>
   </div>
   <footer>
     <p style="margin-bottom:0.5rem;"><a href="index.html">Início</a><a href="termos.html">Termos de Uso</a></p>
-    <p>&copy; 2026 Vectorium Systems</p>
+    <p>&copy; 2026 Vectorium Systems. Todos os direitos reservados.</p>
   </footer>
 </body>
 </html>
