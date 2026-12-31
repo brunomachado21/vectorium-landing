@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gestão para Confeitaria: Como Calcular Lucro Real | Metricora</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <title>Precificação e Controle para Confeitaria | Metricora</title>
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <style>
@@ -38,13 +38,13 @@
     .cta-box{background:var(--gradient-pink);border-radius:20px;padding:3rem 2rem;text-align:center;margin-top:3rem;position:relative;overflow:hidden;}
     .cta-box::before{content:'';position:absolute;top:-50%;left:50%;transform:translateX(-50%);width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,0.1) 0%,transparent 70%);pointer-events:none;}
     .cta-box h3{font-size:1.7rem;font-weight:800;color:#fff;margin-bottom:0.75rem;}
-    .cta-box p{color:rgba(255,255,255,0.85);margin-bottom:2rem;line-height:1.7;}
+    .cta-box p{color:rgba(255,255,255,0.9);margin-bottom:2rem;line-height:1.7;}
     .cta-buttons{display:flex;flex-direction:column;align-items:center;gap:0.85rem;}
     .btn-cta-white{background:#fff;color:#9D174D;font-weight:700;padding:1rem 2rem;border-radius:10px;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.25s;box-shadow:0 4px 20px rgba(0,0,0,0.12);font-family:'Poppins',sans-serif;width:100%;max-width:420px;}
     .btn-cta-white:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.18);}
     .btn-cta-web{background:rgba(255,255,255,0.18);color:#fff;font-weight:700;padding:1rem 2rem;border-radius:10px;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.25s;font-family:'Poppins',sans-serif;width:100%;max-width:420px;border:2px solid rgba(255,255,255,0.6);backdrop-filter:blur(4px);}
     .btn-cta-web:hover{background:rgba(255,255,255,0.28);border-color:#fff;transform:translateY(-2px);}
-    .cta-note{font-size:0.78rem;color:rgba(255,255,255,0.65);margin-top:0.5rem;}
+    .cta-note{font-size:0.78rem;color:rgba(255,255,255,0.8);margin-top:0.5rem;}
     .reveal{opacity:0;transform:translateY(18px);transition:all 0.65s ease;}
     .reveal.in{opacity:1;transform:translateY(0);}
     footer{background:var(--bg-card);border-top:1px solid var(--border);padding:2.5rem 2rem;text-align:center;color:var(--text-muted);font-size:0.875rem;}
@@ -69,47 +69,54 @@
   </header>
   <main style="max-width:800px;margin:0 auto;padding:4rem 1.5rem 5rem;">
     <article class="reveal">
-      <span class="article-badge-pink">🎂 Especialista em Confeitaria</span>
+      <span class="article-badge-pink">Confeitaria e Alimentação</span>
       <h1 style="font-size:clamp(2.2rem,5vw,3.5rem);font-weight:900;line-height:1.1;margin:1rem 0 1.5rem;color:var(--text-primary);letter-spacing:-0.02em;">
-        Pare de pagar para trabalhar: O guia de lucro para <span>Confeiteiras</span>.
+        Calcule o custo real e o preço certo para <span>bolos, doces e marmitas</span>.
       </h1>
-      <p class="article-lead">Você passa horas na cozinha, entrega bolos incríveis, mas no final do mês parece que o dinheiro só deu para repor os ingredientes? O segredo não está na receita, mas na <strong>precificação inteligente</strong>.</p>
+      <p class="article-lead">Chocolate, manteiga e embalagem sobem sem avisar. No Metricora, você cadastra os ingredientes uma vez, monta a receita e vê quanto custa cada unidade antes de fechar o preço.</p>
       <div class="article-section reveal">
-        <h2><span class="section-number">1</span> Controle o custo de cada grama</h2>
-        <p>Farinha, manteiga e chocolate mudam de preço toda semana. No Metricora, você atualiza o custo dos insumos e o app ajusta automaticamente o lucro das suas encomendas. Chega de palpites.</p>
+        <h2><span class="section-number">1</span> Custo atualizado em cada receita</h2>
+        <p>Quando o preço do ingrediente muda no mercado, você atualiza o insumo no app e as receitas vinculadas são recalculadas automaticamente — sem precisar refazer conta em planilha ou no caderno.</p>
       </div>
       <div class="article-section reveal">
-        <h2><span class="section-number">2</span> Lucro Real por Encomenda</h2>
-        <p>Sabe aquele bolo de 2kg que deu um trabalhão? O Metricora te mostra exatamente quanto sobrou no seu bolso depois de descontar a embalagem, a luz e até a entrega. Faturamento é ego, lucro é realidade.</p>
+        <h2><span class="section-number">2</span> Embalagem, taxa e entrega separados</h2>
+        <p>Ao precificar uma encomenda ou unidade, você informa embalagem por unidade, taxa da maquininha ou app e frete por unidade separados do custo dos ingredientes. Ao registrar a venda no caixa, o app já leva esses valores separados para o resumo do mês.</p>
       </div>
       <div class="reveal">
         <div class="screenshot-box" onclick="openModal(this.querySelector('img').src)">
-          <img src="img/print_confeitaria.png" alt="Interface Confeitaria" loading="lazy" />
+          <img src="img/print_confeitaria.png" alt="Tela de receitas e precificação de confeitaria no Metricora" loading="lazy" />
         </div>
-        <p class="screenshot-caption">Veja como o Metricora organiza suas receitas e lucros</p>
+        <p class="screenshot-caption">Exemplo da área de receitas e precificação no Metricora</p>
       </div>
       <div class="article-section reveal">
-        <h2><span class="section-number">3</span> Organização sem planilhas chatas</h2>
-        <p>Nós sabemos que você prefere estar decorando um bolo do que preenchendo o Excel. O Metricora é visual, simples e funciona 100% no seu celular. Gestão de elite em dois cliques.</p>
+        <h2><span class="section-number">3</span> No celular ou no computador, tudo sincronizado</h2>
+        <p>Seus ingredientes, receitas e lançamentos ficam salvos na nuvem (Supabase) e sincronizados entre o app Android e a Versão Web. É só abrir com a mesma conta em qualquer lugar com internet.</p>
       </div>
       <div class="cta-box reveal">
-        <h3>Transforme sua paixão em um negócio lucrativo.</h3>
-        <p>O caderninho de receitas é ótimo, mas o de finanças precisa ser digital e profissional.</p>
+        <h3>Teste no seu próximo bolo ou doce.</h3>
+        <p>O plano Free é gratuito em 1 dispositivo. Se quiser relatórios em PDF, projeções e análise com IA, o upgrade para o PRO custa R$ 97,90 em pagamento único.</p>
         <div class="cta-buttons">
           <a href="https://github.com/brunomachado21/vectorium-landing/releases/download/v1.0.11-direct/metricora_app_release_v1.0.11-direct.apk" class="btn-cta-white" download>
-            <i class="ph-bold ph-download-simple"></i> Baixar Metricora Grátis
+            <i class="ph-bold ph-download-simple"></i> Baixar Metricora Grátis (Android)
           </a>
           <a href="https://vectorium.tec.br/app" class="btn-cta-web" target="_blank" rel="noopener">
-            <i class="ph-bold ph-globe"></i> Prefiro acessar pelo navegador, sem baixar
+            <i class="ph-bold ph-globe"></i> Usar direto no navegador (iPhone e PC)
           </a>
         </div>
-        <p class="cta-note">🔒 Verificado: Livre de Vírus · Exclusivo para Android</p>
+        <p class="cta-note">APK oficial para Android 7.0+ · Também funciona no navegador (iPhone e PC) · Requer internet</p>
       </div>
     </article>
   </main>
   <footer>
-    <p style="margin-bottom:0.5rem;"><a href="index.html">Início</a><a href="salao.html">Salão &amp; Barbearia</a><a href="vendedores.html">Loja &amp; Vendas</a></p>
-    <p>&copy; 2026 Vectorium Systems · Todos os direitos reservados.</p>
+    <p style="margin-bottom:0.5rem;">
+      <a href="index.html">Início</a>
+      <a href="salao.html">Serviços</a>
+      <a href="vendedores.html">Loja &amp; Vendas</a>
+      <a href="vitalicio.html">Plano PRO</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos</a>
+    </p>
+    <p>&copy; 2026 Vectorium Systems · Metricora · Suporte: suporte@vectorium.tec.br</p>
   </footer>
   <div id="imageModal" onclick="closeModal()"><img id="modalImg" src="" alt="Screenshot" /></div>
   <script>

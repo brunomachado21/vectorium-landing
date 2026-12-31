@@ -869,9 +869,9 @@
   <section>
     <div class="hero-wrapper">
       <div class="hero-content reveal">
-        <span class="hero-badge"><i class="ph-fill ph-star"></i> Gestão Financeira Inteligente</span>
-        <h1>Pare de trabalhar<br>no escuro.<br><span>Lucre de verdade.</span></h1>
-        <p>Chega de planilhas e achismos. O Metricora entrega controle de fluxo de caixa, lucro real por venda e DRE profissional — no navegador ou no seu Android.</p>
+        <span class="hero-badge"><i class="ph-fill ph-star"></i> Gestão financeira e precificação</span>
+        <h1>Saiba o custo real.<br>Veja o que sobrou<br><span>no fim do mês.</span></h1>
+        <p>Controle vendas, despesas, ingredientes e o resumo do mês (DRE) em um só lugar — no Android ou direto no navegador.</p>
 
         <div class="price-section">
           <div class="price-block">
@@ -895,9 +895,9 @@
         </div>
 
         <div class="trust-row">
-          <span class="trust-item"><i class="ph-fill ph-shield-check"></i> APK oficial (v1.0.11)</span>
-          <span class="trust-item"><i class="ph-fill ph-device-mobile"></i> Android 6.0+</span>
-          <span class="trust-item"><i class="ph-fill ph-cloud-check"></i> Nuvem sincronizada</span>
+          <span class="trust-item"><i class="ph-fill ph-shield-check"></i> APK oficial para Android</span>
+          <span class="trust-item"><i class="ph-fill ph-device-mobile"></i> Android 7.0+</span>
+          <span class="trust-item"><i class="ph-fill ph-cloud-check"></i> Dados na nuvem (Supabase)</span>
           <span class="trust-item"><i class="ph-fill ph-globe"></i> Web no navegador</span>
         </div>
       </div>
@@ -1122,10 +1122,10 @@
             <li><i class="ph-fill ph-check-circle"></i> Tudo incluído no plano Free</li>
             <li><i class="ph-fill ph-check-circle"></i> Até 2 dispositivos simultâneos</li>
             <li><i class="ph-fill ph-check-circle"></i> Relatório comparativo e projeção financeira</li>
-            <li><i class="ph-fill ph-check-circle"></i> DRE com Inteligência Artificial</li>
-            <li><i class="ph-fill ph-check-circle"></i> Conselheiro IA financeiro (Coach de Vendas)</li>
-            <li><i class="ph-fill ph-check-circle"></i> Exportação de DRE em PDF</li>
+            <li><i class="ph-fill ph-check-circle"></i> DRE com IA e Coach de Vendas (IA)*</li>
+            <li><i class="ph-fill ph-check-circle"></i> Exportação de DRE em PDF (com IA opcional)</li>
           </ul>
+          <p style="font-size:0.75rem;color:var(--text-muted);margin:-0.6rem 0 1rem;text-align:left;">*Uso justo: até 30 consultas de IA por dia.</p>
           <a href="vitalicio.html" class="btn btn-primary" style="width: 100%; justify-content: center;">
             <i class="ph-fill ph-crown"></i> Quero o Metricora PRO
           </a>
@@ -1143,8 +1143,12 @@
       </div>
       <div class="faq-list reveal">
         <div class="faq-item">
-          <button class="faq-question" onclick="toggleFaq(this)">É realmente gratuito? <i class="ph-bold ph-plus"></i></button>
-          <div class="faq-answer">Você pode começar gratuitamente no <strong>plano Free</strong> (1 dispositivo ativo, sem cartão de crédito). Se quiser recursos avançados — como DRE com IA, Conselheiro IA, exportação em PDF, projeções e uso em até 2 dispositivos — o upgrade para o <strong>plano PRO custa R$ 97,90 em pagamento único</strong>, sem mensalidade.</div>
+          <button class="faq-question" onclick="toggleFaq(this)">Quanto custa? Tem mensalidade? <i class="ph-bold ph-plus"></i></button>
+          <div class="faq-answer">Você pode começar no <strong>plano Free (R$ 0)</strong>, com 1 dispositivo ativo e sem cartão de crédito. Se quiser recursos avançados — como DRE com IA, Coach de Vendas (IA, até 30 consultas/dia), exportação em PDF, projeções e até 2 dispositivos simultâneos — o upgrade para o <strong>plano PRO custa R$ 97,90 em pagamento único</strong>, sem mensalidade.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Como recebo e ativo o plano PRO? <i class="ph-bold ph-plus"></i></button>
+          <div class="faq-answer">O pagamento é processado pelo Stripe (Pix ou cartão). Após a confirmação, sua chave de ativação é enviada para o e-mail informado na compra (remetente <strong>suporte@vectorium.tec.br</strong>). Para ativar, entre no app com <strong>o mesmo e-mail real</strong> da compra (contas só por usuário/@metricora.app não ativam chaves) e informe a chave em <em>Configurações → Ativar PRO</em>. Você tem 7 dias corridos para solicitar reembolso integral (Art. 49 do CDC).</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">O app precisa de internet? <i class="ph-bold ph-plus"></i></button>
@@ -1156,15 +1160,15 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">Meus dados ficam seguros? <i class="ph-bold ph-plus"></i></button>
-          <div class="faq-answer">Sim. A autenticação é feita via Supabase Auth (e-mail ou Google) e as tabelas possuem políticas de acesso por usuário (RLS) para que cada conta acesse apenas seus próprios registros. Os recursos de IA do plano PRO usam a API do Google Gemini e os pagamentos são processados pelo Stripe.</div>
+          <div class="faq-answer">A autenticação é feita via Supabase Auth (e-mail ou Google) e as tabelas possuem políticas de acesso por usuário (RLS) para isolar os registros de cada conta. As análises de IA do plano PRO usam a API do Google Gemini e os pagamentos são processados pelo Stripe. Veja todos os detalhes na <a href="privacidade.html" style="color:var(--accent-blue);text-decoration:underline;">Política de Privacidade</a>.</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">Funciona em iOS (iPhone)? <i class="ph-bold ph-plus"></i></button>
-          <div class="faq-answer">Atualmente o Metricora está disponível como APK para Android (6.0 ou superior) e pela Versão Web no navegador (que pode ser acessada pelo Safari no iPhone).</div>
+          <div class="faq-answer">Atualmente o Metricora está disponível como APK para Android (7.0 ou superior) e pela Versão Web no navegador (que pode ser acessada pelo Safari no iPhone).</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">Como instalar o APK no Android? <i class="ph-bold ph-plus"></i></button>
-          <div class="faq-answer">Baixe o arquivo APK oficial na página de download, autorize a opção de instalar apps desconhecidos nas configurações do Android para o seu navegador e abra o arquivo baixado. O processo leva cerca de 2 minutos.</div>
+          <div class="faq-answer">Baixe o APK oficial na página de download, autorize a instalação de apps desconhecidos para o seu navegador nas configurações do Android e abra o arquivo. Por ser instalado fora da Play Store, o Android ou o Play Protect podem exibir um aviso padrão antes de concluir.</div>
         </div>
       </div>
     </div>
@@ -1175,7 +1179,7 @@
     <div class="section-container">
       <div class="cta-section reveal">
         <p class="section-label">Comece Agora</p>
-        <h2 class="section-title" style="max-width: 600px; margin: 0 auto 1rem;">Assuma o controle total do seu negócio hoje.</h2>
+        <h2 class="section-title" style="max-width: 600px; margin: 0 auto 1rem;">Comece grátis no celular ou no navegador.</h2>
         <p style="max-width: 520px; margin: 0 auto 2.5rem; line-height: 1.8;">Organize suas vendas, despesas e lucros em um só lugar — no celular ou no navegador.</p>
         <div style="display: flex; flex-direction: column; align-items: center; gap: 0.9rem;">
           <a href="baixar.html" class="btn-cta-white">
@@ -1185,7 +1189,7 @@
             <i class="ph-bold ph-globe"></i> Acessar Versão Web no navegador
           </a>
         </div>
-        <p style="font-size: 0.8rem; margin-top: 1.25rem;">🔒 Plano Free sem cartão · Android 6.0+ · Sem anúncios</p>
+        <p style="font-size: 0.8rem; margin-top: 1.25rem;">🔒 Plano Free sem cartão · Android 7.0+ · Sem anúncios</p>
       </div>
     </div>
   </section>
@@ -1200,7 +1204,7 @@
       <a href="privacidade.html">Privacidade</a>
       <a href="termos.html">Termos</a>
     </p>
-    <p>&copy; 2026 Vectorium Systems · Metricora v1.0.11 · A matemática não falha.</p>
+    <p>&copy; 2026 Vectorium Systems · Metricora · Suporte: suporte@vectorium.tec.br</p>
   </footer>
 
   <!-- MODAL -->

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Métricas de Lucro e DRE Real | Metricora PRO v1.0.11</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <title>Controle de Caixa, Custos e DRE para Loja e Varejo | Metricora</title>
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <style>
@@ -40,13 +40,13 @@
     .cta-box{background:var(--gradient);border-radius:20px;padding:3rem 2rem;text-align:center;margin-top:3rem;position:relative;overflow:hidden;}
     .cta-box::before{content:'';position:absolute;top:-50%;left:50%;transform:translateX(-50%);width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,0.1) 0%,transparent 70%);pointer-events:none;}
     .cta-box h3{font-size:1.7rem;font-weight:800;color:#fff;margin-bottom:0.75rem;}
-    .cta-box p{color:rgba(255,255,255,0.85);margin-bottom:2rem;line-height:1.7;}
+    .cta-box p{color:rgba(255,255,255,0.9);margin-bottom:2rem;line-height:1.7;}
     .cta-buttons{display:flex;flex-direction:column;align-items:center;gap:0.85rem;}
     .btn-cta-white{background:#fff;color:#047857;font-weight:700;padding:1rem 2rem;border-radius:10px;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.25s;box-shadow:0 4px 20px rgba(0,0,0,0.12);font-family:'Poppins',sans-serif;width:100%;max-width:420px;}
     .btn-cta-white:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.18);}
     .btn-cta-web{background:rgba(255,255,255,0.18);color:#fff;font-weight:700;padding:1rem 2rem;border-radius:10px;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;transition:all 0.25s;font-family:'Poppins',sans-serif;width:100%;max-width:420px;border:2px solid rgba(255,255,255,0.6);backdrop-filter:blur(4px);}
     .btn-cta-web:hover{background:rgba(255,255,255,0.28);border-color:#fff;transform:translateY(-2px);}
-    .cta-note{font-size:0.78rem;color:rgba(255,255,255,0.65);margin-top:0.5rem;}
+    .cta-note{font-size:0.78rem;color:rgba(255,255,255,0.8);margin-top:0.5rem;}
     .reveal{opacity:0;transform:translateY(18px);transition:all 0.65s ease;}
     .reveal.in{opacity:1;transform:translateY(0);}
     footer{background:var(--bg-card);border-top:1px solid var(--border);padding:2.5rem 2rem;text-align:center;color:var(--text-muted);font-size:0.875rem;}
@@ -71,47 +71,54 @@
   </header>
   <main style="max-width:800px;margin:0 auto;padding:4rem 1.5rem 5rem;">
     <article class="reveal">
-      <span class="article-badge-green">🏪 Atualização v1.0.11 Disponível</span>
+      <span class="article-badge-green">Loja, Varejo e E-commerce</span>
       <h1 style="font-size:clamp(2.2rem,5vw,3.5rem);font-weight:900;line-height:1.1;margin:1rem 0 1.5rem;color:var(--text-primary);letter-spacing:-0.02em;">
-        Separe o seu bolso da empresa com o novo <span>DRE Profissional</span>.
+        Separe o caixa da loja das retiradas com o <span>resumo do mês (DRE)</span>.
       </h1>
-      <p class="article-lead">Você vende todos os dias, o faturamento cresce, mas no final do mês o lucro some. O problema quase sempre está na falta de separação entre despesas operacionais e retiradas do sócio. O Metricora resolve isso.</p>
+      <p class="article-lead">Vender bem não garante saldo positivo no fim do mês. Sem separar custo do produto, taxas, despesas da operação e retiradas pessoais, o caixa parece cheio até a hora de repor estoque.</p>
       <div class="article-section reveal">
-        <h2><span class="section-number">1</span> Gestão de Manufatura Integrada <span class="metric-badge">NOVO</span></h2>
-        <p>Agora você cadastra insumos, monta fichas técnicas avançadas e o sistema calcula automaticamente o custo real da sua produção. Sem achismos, sem precificação errada.</p>
+        <h2><span class="section-number">1</span> Custo do produto, taxas e frete separados</h2>
+        <p>Cadastre itens, fornecedores e despesas por venda (custo do produto, embalagem, frete e taxas). Para quem trabalha com prata, semijoias ou kits, há também o modo dedicado de <strong>Joias &amp; Acessórios</strong> dentro do app.</p>
       </div>
       <div class="reveal">
         <div class="screenshot-box" onclick="openModal(this.querySelector('img').src)">
-          <img src="img/print_loja.png" alt="Dashboard v1.0.11" loading="lazy" />
+          <img src="img/print_loja.png" alt="Painel financeiro de loja e vendas no Metricora" loading="lazy" />
         </div>
-        <p class="screenshot-caption">O novo painel de Lucro Real e sangria de caixa</p>
+        <p class="screenshot-caption">Exemplo do painel de vendas, custos e resultado no Metricora</p>
       </div>
       <div class="article-section reveal">
-        <h2><span class="section-number">2</span> DRE e Fluxo de Caixa Blindado <span class="metric-badge">DRE</span></h2>
-        <p>A v1.0.11 traz backup automático na nuvem e autenticação por e-mail. Além disso, mantém a distinção obrigatória entre despesas operacionais e retiradas de sócio (pró-labore). Entenda, pela primeira vez, se a sua empresa é lucrativa.</p>
+        <h2><span class="section-number">2</span> Resumo mensal (DRE) na nuvem <span class="metric-badge">DRE</span></h2>
+        <p>Todos os lançamentos ficam sincronizados na nuvem (Supabase), com login por e-mail ou Google. O resumo mensal separa despesas do negócio e retiradas pessoais (pró-labore) para mostrar o resultado real da loja.</p>
       </div>
       <div class="article-section reveal">
-        <h2><span class="section-number">3</span> Relatórios PDF em 1 clique</h2>
-        <p>Exporte relatórios profissionais para apresentar ao contador, banco ou sócio. Credibilidade que antes custava caro, agora gratuita na ponta dos seus dedos.</p>
+        <h2><span class="section-number">3</span> PDF e análises com IA <span class="metric-badge">PLANO PRO</span></h2>
+        <p>No <strong>plano PRO (R$ 97,90 em pagamento único)</strong>, você pode exportar o DRE em PDF (com análise por IA opcional), consultar projeções, usar o Coach de Vendas (IA) e acessar em até 2 dispositivos simultâneos.</p>
       </div>
       <div class="cta-box reveal">
-        <h3>Assuma o controle total do seu negócio.</h3>
-        <p>Junte-se a centenas de empreendedores que pararam de trabalhar no escuro.</p>
+        <h3>Comece no plano Free sem cartão.</h3>
+        <p>O plano Free é gratuito em 1 dispositivo. Quando precisar de PDF, projeções e IA, o upgrade para o PRO é um pagamento único de R$ 97,90 — sem mensalidade.</p>
         <div class="cta-buttons">
           <a href="https://github.com/brunomachado21/vectorium-landing/releases/download/v1.0.11-direct/metricora_app_release_v1.0.11-direct.apk" class="btn-cta-white" download>
-            <i class="ph-bold ph-download-simple"></i> Baixar Metricora PRO v1.0.11 Grátis
+            <i class="ph-bold ph-download-simple"></i> Baixar Metricora Grátis (Android)
           </a>
           <a href="https://vectorium.tec.br/app" class="btn-cta-web" target="_blank" rel="noopener">
-            <i class="ph-bold ph-globe"></i> Prefiro acessar pelo navegador, sem baixar
+            <i class="ph-bold ph-globe"></i> Usar direto no navegador (iPhone e PC)
           </a>
         </div>
-        <p class="cta-note">🔒 Binário Ofuscado · Android 6.0+ · Sem mensalidade</p>
+        <p class="cta-note">APK oficial para Android 7.0+ · Requer internet · <a href="vitalicio.html" style="color:#fff;text-decoration:underline;">Ver detalhes do plano PRO</a></p>
       </div>
     </article>
   </main>
   <footer>
-    <p style="margin-bottom:0.5rem;"><a href="index.html">Início</a><a href="salao.html">Salão &amp; Barbearia</a><a href="confeitaria.html">Confeitaria</a></p>
-    <p>&copy; 2026 Vectorium Systems · A matemática não falha.</p>
+    <p style="margin-bottom:0.5rem;">
+      <a href="index.html">Início</a>
+      <a href="confeitaria.html">Confeitaria</a>
+      <a href="salao.html">Serviços</a>
+      <a href="vitalicio.html">Plano PRO</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos</a>
+    </p>
+    <p>&copy; 2026 Vectorium Systems · Metricora · Suporte: suporte@vectorium.tec.br</p>
   </footer>
   <div id="imageModal" onclick="closeModal()"><img id="modalImg" src="" alt="Screenshot" /></div>
   <script>
